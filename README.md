@@ -1,5 +1,7 @@
 # Hi, I'm Hari Praneeth 👋
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&vCenter=true&width=600&lines=AI+Engineer+at+BreviqAI;Building+RAG+assistants+with+measured+accuracy;Document+intelligence+%26+ML+pipelines;Evaluation%2C+evidence+and+reliability" alt="AI Engineer at BreviqAI, building RAG assistants, document intelligence and ML pipelines" />
+
 **AI Engineer** at BreviqAI · Hyderabad, India
 
 I build practical AI systems that hold up in the real world: RAG assistants with measured accuracy,
@@ -29,6 +31,15 @@ tools that explain CI failures. I care about evaluation, evidence and reliabilit
   <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,react,vite,tailwind&perline=7" alt="Python, TypeScript, JavaScript, FastAPI, React, Vite, Tailwind CSS" />
   <br />
   <img src="https://skillicons.dev/icons?i=sklearn,pytorch,postgres,mysql,redis,docker,githubactions&perline=7" alt="scikit-learn, PyTorch, PostgreSQL, MySQL, Redis, Docker, GitHub Actions" />
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=praneeth-hari&theme=dark&hide_border=true&background=00000000" />
+    <img src="https://streak-stats.demolab.com?user=praneeth-hari&theme=default&hide_border=true&background=00000000" alt="GitHub contribution streak for praneeth-hari" />
+  </picture>
 </p>
 
 <p align="center">
