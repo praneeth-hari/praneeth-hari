@@ -10,6 +10,10 @@ tools that explain CI failures. I care about evaluation, evidence and reliabilit
 - 🧠 Focus: LLM apps, RAG, agents, ML pipelines, AI observability
 - 🌐 Portfolio: [hari-portfolio-lac-nine.vercel.app](https://hari-portfolio-lac-nine.vercel.app/)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kurapati-hari-praneeth-0a6699259/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hari-portfolio-lac-nine.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kurapatiharipraneeth2004@gmail.com)
+
 ## Featured projects
 
 | Project | What it does |
