@@ -5,8 +5,8 @@
 **AI Engineer** at BreviqAI · Hyderabad, India
 
 I build practical AI systems that hold up in the real world: RAG assistants with measured accuracy,
-document intelligence for bank statements and medical bills, ML trading pipelines, and developer
-tools that explain CI failures. I care about evaluation, evidence and reliability, not just demos.
+document intelligence for bank statements and medical bills, a helpdesk with AI triage, and
+AI observability. I care about evaluation, evidence and reliability, not just demos.
 
 - 🔭 Currently building AI products at **BreviqAI**
 - 🧠 Focus: LLM apps, RAG, agents, ML pipelines, AI observability
@@ -20,10 +20,10 @@ tools that explain CI failures. I care about evaluation, evidence and reliabilit
 
 | Project | What it does |
 | --- | --- |
-| [**CI-Failure-Analyzer**](https://github.com/praneeth-hari/CI-Failure-Analyzer) | Self-hosted, evidence-backed root cause analysis for GitHub Actions failures: log extraction, flaky test detection, RAG and an investigation agent, with measured accuracy. |
-| [**BillGuard**](https://github.com/praneeth-hari/BillGuard) | AI auditor for Indian hospital and pharmacy bills that detects overcharges against NPPA ceiling prices, with evidence. |
-| [**Autonomous-Equity-Trader**](https://github.com/praneeth-hari/Autonomous-Equity-Trader) | ML-powered paper-trading system for US stocks: leakage-safe walk-forward validation, a risk engine with regime filter, news and macro signals, and a Streamlit dashboard. |
-| [**Bank-Statement-Intelligence**](https://github.com/praneeth-hari/Bank-Statement-Intelligence) | Extracts transactions from bank statement PDFs and scans, with confidence scoring, reconciliation checks and human review, evaluated on synthetic data with ground truth. |
+| [**ServiceDesk-AI**](https://github.com/praneeth-hari/ServiceDesk-AI) | IT helpdesk with business-hours SLA tracking, ticket triage and duplicate detection. FastAPI, React and MySQL, with CI security scans. Triage accuracy is benchmarked on a synthetic 600-ticket set, with the limits written down. |
+| [**Evaluated-Docs-Assistant**](https://github.com/praneeth-hari/Evaluated-Docs-Assistant) | A documentation RAG assistant (PostgreSQL with pgvector, hybrid BM25 and vector retrieval, local Ollama model) that answers with citations and refuses when evidence is weak. Evaluation rules were written down before the held-out runs; the question sets are small (20 answerable held-out questions). |
+| [**BillGuard**](https://github.com/praneeth-hari/BillGuard) | Auditor for Indian hospital and pharmacy bills: OCR, medicine matching and deterministic price rules, with evidence for each flag. Measured on synthetic bills only; the NPPA ceiling-price list it ships is from 2020, so that check reports "review" rather than a confirmed overcharge. |
+| [**AI-Observability-Platform**](https://github.com/praneeth-hari/AI-Observability-Platform) | An OpenTelemetry collector gateway for AI agents: API-key authentication, TLS, PII redaction before data is stored, forwarding to Langfuse, plus a Helm chart and Argo CD configuration. |
 
 ## Tech stack
 
